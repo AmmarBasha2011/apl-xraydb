@@ -3,7 +3,7 @@
  "package": "xraydb",
  "version": "1.0.0",
  "title": "مكتبة xraydb للغة APL",
- "description": "مكتبة xraydb للغة APL. كلمات عربية للغة APL تلف حزمة xraydb.",
+ "description": "بيانات تفاعل الأشعة السينية مع المادة بأسماء عربية: الصيغ والطاقات.",
  "entry": "xraydb_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
