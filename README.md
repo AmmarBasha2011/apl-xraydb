@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة xraydb للغة APL
 
 مكتبة xraydb للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `xraydb`.
